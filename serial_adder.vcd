@@ -1,0 +1,106 @@
+$date
+	Thu Sep 10 15:04:23 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1s
+$end
+$scope module serial_test $end
+$var wire 1 ! sum $end
+$var reg 1 " a $end
+$var reg 1 # b $end
+$var reg 1 $ clk $end
+$var reg 1 % reset $end
+$scope module dut $end
+$var wire 1 " a $end
+$var wire 1 # b $end
+$var wire 1 $ clk $end
+$var wire 1 % reset $end
+$var reg 1 & carry $end
+$var reg 1 ' carry_next $end
+$var reg 1 ! sum $end
+$var reg 1 ( sum_next $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+$end
+#0
+$dumpvars
+0(
+0'
+0&
+1%
+0$
+0#
+0"
+0!
+$end
+#5
+1$
+#10
+0$
+#12
+0%
+#14
+1(
+1#
+#15
+1!
+1$
+#20
+0$
+#24
+1'
+0(
+1"
+#25
+1(
+0!
+1&
+1$
+#30
+0$
+#34
+0(
+0#
+#35
+1$
+#40
+0$
+#44
+0'
+1(
+0"
+#45
+0(
+1!
+0&
+1$
+#50
+0$
+#55
+0!
+1$
+#60
+0$
+#65
+1$
+#70
+0$
+#75
+1$
+#80
+0$
+#85
+1$
+#90
+0$
+#95
+1$
+#100
+0$
+#104
